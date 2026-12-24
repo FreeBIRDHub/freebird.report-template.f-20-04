@@ -1,0 +1,35 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_20.04_X0010,F_20.04,X,0010,Gross carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0011,F_20.04,X,0011,Of which: held for trading or trading,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0012,F_20.04,X,0012,"Of which: financial assets subject to impairment, including cash balances at central banks and other demand deposits",2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0022,F_20.04,X,0022,Of which: forborne,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0025,F_20.04,X,0025,Of which: non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0026,F_20.04,X,0026,Of which: defaulted,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0031,F_20.04,X,0031,Accumulated impairment,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_X0040,F_20.04,X,0040,Accumulated negative changes in fair value due to credit risk on non-performing exposures,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0010,F_20.04,Y,0010,Derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0020,F_20.04,Y,0020,Of which: credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0030,F_20.04,Y,0030,Of which: other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0040,F_20.04,Y,0040,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0050,F_20.04,Y,0050,Of which: credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0060,F_20.04,Y,0060,Of which: other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0070,F_20.04,Y,0070,Of which: non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0075,F_20.04,Y,0075,Cash balances at central banks and other demand deposits,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0080,F_20.04,Y,0080,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0090,F_20.04,Y,0090,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0100,F_20.04,Y,0100,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0110,F_20.04,Y,0110,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0120,F_20.04,Y,0120,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0130,F_20.04,Y,0130,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0140,F_20.04,Y,0140,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0150,F_20.04,Y,0150,Central banks,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0160,F_20.04,Y,0160,General governments,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0170,F_20.04,Y,0170,Credit institutions,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0180,F_20.04,Y,0180,Other financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0190,F_20.04,Y,0190,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0200,F_20.04,Y,0200,Of which: Small and medium sized enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0210,F_20.04,Y,0210,Of which: Loans collateralized by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0220,F_20.04,Y,0220,Households,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0230,F_20.04,Y,0230,Of which: Loans collateralized by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Y0240,F_20.04,Y,0240,Of which: Credit for consumption,2026-03-01,9999-12-31
+FREEBIRD,F_20.04_Z0010,F_20.04,Z,0010,Residence of counterparty,2026-03-01,9999-12-31
